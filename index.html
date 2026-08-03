@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS-Specificity and Inheritance</title>
+    <style>
+               li{
+                     color: red;
+                     color: green;
+
+               }
+
+               ol{
+                    list-style: none;
+               }
+
+               li{
+                     color: blue;
+               }
+             
+               .second{
+                          color: coral;
+               }
+
+               li[draggable]{
+                                color:firebrick;
+               }
+
+               #first{
+                         color: orange !important;
+               }
+              
+               
+    </style>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <ol>
+             <li>SUSHMITHA</li>
+             <li id="first" class="second" draggable="false" style="color: olivedrab;">SHREYA</li>
+    </ol>
+</body>
+</html>
